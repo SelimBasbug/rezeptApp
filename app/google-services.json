@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1083902652701",
+    "project_id": "rezeptapp-66ce3",
+    "storage_bucket": "rezeptapp-66ce3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1083902652701:android:073c446bec616f60edb1f4",
+        "android_client_info": {
+          "package_name": "com.example.rezeptapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmgS_vvi1YWDBjhYHf1uObFnDTGY0B9ZY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
