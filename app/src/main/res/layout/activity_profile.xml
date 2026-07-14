@@ -1,36 +1,71 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="32dp"
-    android:layout_marginTop="32dp">
+    android:layout_height="match_parent">
 
-    <TextView
-        android:layout_width="wrap_content"
+    <LinearLayout
+        android:id="@+id/ProfileInfo"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_gravity="center"
-        android:layout_marginBottom="32dp"
-        android:text="Mein Profil"
-        android:textStyle="bold"
-        />
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:layout_marginTop="16dp">
 
-    <TextView
-        android:id="@+id/UsernameTextProfile"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Benutzername"
-        />
-    <TextView
-        android:id="@+id/EmailTextProfile"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginBottom="32dp"
-        android:text="Email"
-        />
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Hier kommen später noch die eigenen Rezepte!"
-        />
-</LinearLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="32dp"
+            android:text="Mein Profil"
+            android:textStyle="bold"
+            android:textSize="32sp"
+            />
+
+        <TextView
+            android:id="@+id/UsernameTextProfile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Benutzername"
+            />
+        <TextView
+            android:id="@+id/EmailTextProfile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Email"
+            />
+        <TextView
+            android:id="@+id/CreationDateProfile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            android:text="Erstellt am."
+            />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            android:text="Meine Rezepte"
+            android:layout_gravity="center"
+            android:textSize="24sp"
+            />
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/ProfileRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/ProfileInfo"
+        android:layout_above="@id/bottom_navigation"
+        android:paddingHorizontal="8dp" />
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+    android:id="@+id/bottom_navigation"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_alignParentBottom="true"
+    android:background="#FFFFFF"
+    app:labelVisibilityMode="labeled"
+    app:itemHorizontalTranslationEnabled="false"
+    app:menu="@menu/navbar_menu" />
+</RelativeLayout>

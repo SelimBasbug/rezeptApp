@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navbarHome"
+        android:title="Home"
+        android:icon="@android:drawable/ic_menu_gallery"
+        />
+    <item
+        android:id="@+id/navbarNew"
+        android:title="Neu"
+        android:icon="@android:drawable/ic_menu_add"
+        />
+    <item
+        android:id="@+id/navbarProfile"
+        android:title="Profil"
+        android:icon="@android:drawable/ic_menu_preferences"
+        />
+    <item
+        android:id="@+id/navbarLogout"
+        android:title="Logout"
+        android:icon="@android:drawable/ic_menu_close_clear_cancel"
+        />
+</menu>
