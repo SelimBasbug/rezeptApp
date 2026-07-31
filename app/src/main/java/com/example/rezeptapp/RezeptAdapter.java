@@ -68,7 +68,6 @@ public class RezeptAdapter extends RecyclerView.Adapter<RezeptAdapter.RezeptView
 
         holder.itemView.setOnClickListener(v -> {
             android.content.Intent intent = new android.content.Intent(v.getContext(), RezeptDetailActivity.class);
-            // Wir packen die Rezeptdaten in den "Rucksack" (Intent) für die neue Seite
             intent.putExtra("EXTRA_REZEPT_ID", aktuellesRezept.getRezeptID());
             intent.putExtra("EXTRA_TITEL", aktuellesRezept.getTitel());
             intent.putExtra("EXTRA_ZUTATEN", aktuellesRezept.getZutaten());

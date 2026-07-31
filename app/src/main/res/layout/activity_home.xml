@@ -14,14 +14,45 @@
         android:textStyle="bold"
         android:padding="16dp" />
 
+    <LinearLayout
+        android:id="@+id/SearchSortBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/HomeTitel"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        >
+
+        <EditText
+            android:id="@+id/HomeSearchInput"
+            android:layout_weight="1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hint="Suchen..."
+            android:singleLine="true"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="8dp"
+            android:background="#cccccc" />
+
+        <Spinner
+            android:id="@+id/HomeSortDropdown"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="8dp"
+            android:backgroundTint="#cccccc" />
+
+    </LinearLayout>
+
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/RezeptListe"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
+        android:layout_height="wrap_content"
         android:layout_above="@id/bottom_navigation"
         android:paddingHorizontal="8dp"
         android:paddingVertical="16dp"
-        android:layout_below="@id/HomeTitel" />
+        android:layout_below="@id/SearchSortBar" />
+
 
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottom_navigation"
